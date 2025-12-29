@@ -1,2 +1,4 @@
 config:
   aws:region: us-east-1
+  soat-3:SPRING_DATASOURCE_URL:
+    secure: AAABAMjGqCcGuRt74YroGchfXXvCbSBRivDsofj3Yto53uaoxa8usuTVt4PHRgCvISwsOsnGiKS2py0hB4mHx+CxmZut+4nQRhxDW82WjML8Vs/gNkl2ieRdpV0j5ezb45dtvFr/jG/x/aK/iD04kNrnMyPwK06O0k6yvkZ4ezER+IJMwNSByt7mOzhpGp2sQkGQ+jaOddZiDWAraFO6zFFbyV6WnEt4xEpIiO8ubhG5GsQ/XGRczKVuSDFnXmcK2+k=
