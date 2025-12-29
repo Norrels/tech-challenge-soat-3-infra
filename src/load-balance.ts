@@ -1,5 +1,5 @@
 import * as awsx from "@pulumi/awsx";
-import { cluster } from "../cluster";
+import { cluster } from "./cluster";
 
 export const appLoadBalancer = new awsx.classic.lb.ApplicationLoadBalancer(
   "app-lb",

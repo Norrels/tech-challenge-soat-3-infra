@@ -23,7 +23,7 @@ const appTargetGroup = appLoadBalancer.createTargetGroup("app-target", {
 });
 
 export const appHttpListener = appLoadBalancer.createListener(
-  "auth-listener",
+  "app-listener",
   {
     port: 8080,
     protocol: "HTTP",
